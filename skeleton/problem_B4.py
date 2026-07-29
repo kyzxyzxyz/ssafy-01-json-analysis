@@ -14,7 +14,7 @@ if file_path.exists():  # 파일이 존재할 경우
 
     # 3. 출판일을 기준으로 최신 도서 10개 추출 (hint: sorted 함수 key 속성)
     a = sorted(books, key = lambda x:x['pubDate'], reverse=True)
-    latest_books = a[:9]
+    latest_books = a[:10]
 
     # 4. 결과 출력
     print("최신 도서 10개:")
